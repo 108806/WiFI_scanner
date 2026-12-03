@@ -12,6 +12,7 @@ A comprehensive Android application that scans for WiFi networks and logs detail
 
 Live scan, the stored network database, and the wardriving map. SSIDs and BSSIDs
 are redacted.
+
 ## Features
 
 ### 🔍 **Advanced WiFi Network Detection**

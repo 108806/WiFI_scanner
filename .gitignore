@@ -89,3 +89,6 @@ api_keys.txt
 # Screenshots that might show sensitive network data
 screenshots/
 screen_*.png
+
+# README screenshots (explicitly tracked)
+!docs/screenshots/
