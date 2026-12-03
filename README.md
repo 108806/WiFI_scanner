@@ -2,6 +2,16 @@
 
 A comprehensive Android application that scans for WiFi networks and logs detailed information about detected access points with advanced anomaly detection and dark theme interface. The app captures essential data including SSID, BSSID, MAC address, GPS coordinates, signal strength, and provides security analysis with evil twin detection.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/scan-list.png" width="290" alt="Live scan list showing signal, band and security type">
+  <img src="docs/screenshots/database.png" width="290" alt="Stored network database with evil-twin and downgrade flags">
+  <img src="docs/screenshots/wardriving-map.jpg" width="290" alt="Wardriving map of observed networks">
+</p>
+
+Live scan, the stored network database, and the wardriving map. SSIDs and BSSIDs
+are redacted.
 ## Features
 
 ### 🔍 **Advanced WiFi Network Detection**
